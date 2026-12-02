@@ -1,8 +1,4 @@
-import { registerRootComponent } from 'expo';
-
-import App from './App';
-
-// registerRootComponent calls AppRegistry.registerComponent('main', () => App);
-// It also ensures that whether you load the app in Expo Go or in a native build,
-// the environment is set up appropriately
-registerRootComponent(App);
+// Background tasks must be defined before the app renders, and also when the OS starts
+// the app headlessly to deliver a location/geofence event.
+import './src/lib/tasks';
+import 'expo-router/entry';
