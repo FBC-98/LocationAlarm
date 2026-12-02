@@ -10,7 +10,7 @@
     "backgroundColor": "#0B1020",
     "ios": {
       "supportsTablet": false,
-      "bundleIdentifier": "com.example.wakepoint",
+      "bundleIdentifier": "com.fbc98.wakepoint",
       "infoPlist": {
         "UIBackgroundModes": [
           "location",
@@ -23,7 +23,7 @@
       }
     },
     "android": {
-      "package": "com.example.wakepoint",
+      "package": "com.fbc98.wakepoint",
       "adaptiveIcon": {
         "backgroundColor": "#0B1020",
         "foregroundImage": "./assets/android-icon-foreground.png",
